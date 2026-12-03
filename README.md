@@ -74,7 +74,7 @@
 
 ## **데이터베이스 설계**
 
-**AWS로 구축한 RDS(MariaDB) 서버**에 아래와 같은 구조로 데이터를 저장합니다. 모든 데이터는 MariaDB에서 관리합니다.
+마음C는 공원과 산책길 정보, 사용자 감정 분석 결과, 맞춤형 추천 결과와 방문 상태를 용도별 테이블로 관리합니다.
 
 **1.  `tb_parks`- 공원 정보**
 
@@ -110,7 +110,7 @@
 
 `.env` 파일을 통해 환경 변수를 관리합니다. 
 
-- `DATABASE_URL`: Supabase 연결
+- `DATABASE_URL`: 백엔드에서 사용하는 데이터베이스 연결
 - `JWT_SECRET_KEY` : 비밀번호 해싱에 필요한 시크릿 키
 - `OPENWEATHER_API_KEY` : openweather API 키
 - `OPENAI_API_KEY` : Open AI API 키
@@ -122,7 +122,5 @@
 ## **서비스 아키텍처**
 <img width="2276" height="1703" alt="image" src="https://github.com/user-attachments/assets/798df784-914e-47fa-8cd0-62396225fa4a" />
 
----
-## **시연 영상**
 
 
