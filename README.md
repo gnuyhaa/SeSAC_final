@@ -25,7 +25,7 @@
 ├── llm/              # LLM 
 ├── analysis/         # 데이터 수집 및 분석
 ├── crawler/          # 데이터 크롤링
-├── datebase/         # 데이터베이스 설정
+├── database/         # 데이터베이스 설정
 ├── README.md         # 프로젝트 안내 문서
 └── requirements.txt  # 설치된 모듈 문서
 ```
